@@ -29,6 +29,7 @@ classifiers = [
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3 :: Only",
     "License :: OSI Approved :: BSD License",
 ]
@@ -79,7 +80,7 @@ graph_onedrive = ["py.typed"]
 # ---- Tooling Configurations ----
 
 [tool.black]
-target-version = ["py39", "py310", "py311", "py312", "py313"]
+target-version = ["py39", "py310", "py311", "py312", "py313", "py314"]
 
 [tool.coverage.run]
 plugins = ["covdefaults",]
@@ -112,7 +113,7 @@ disallow_untyped_defs = false
 
 [tool.tox]
 requires = ["tox>=4.0"]
-env_list = ["py39", "py310", "py311", "py312", "py313", "style-and-typing"]
+env_list = ["py39", "py314", "py315", "style-and-typing"]
 skip_missing_interpreters = true
 
 [tool.tox.env_run_base]
